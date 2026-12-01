@@ -1,4 +1,4 @@
-# ID Stage (Instruction Decode)
+     # ID Stage (Instruction Decode)
 
 module id_stage(
     input  logic        clk,
