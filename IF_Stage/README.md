@@ -1,4 +1,4 @@
-# IF Stage (Instruction Fetch)
+               # IF Stage (Instruction Fetch)
 
 module if_stage (
     input  logic        clk,
