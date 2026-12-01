@@ -1,4 +1,4 @@
-# EX Stage (Execute)
+    # EX Stage (Execute)
 
 module ex_stage (
     input  logic [31:0] rs1_data,
